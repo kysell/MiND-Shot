@@ -3618,13 +3618,13 @@
   "rsi2_bracket_eth": {
     "active_trade": {
       "asset": "ETH",
-      "duration_sec": 0,
+      "duration_sec": 25519,
       "entry": 1531.59,
       "exit_style": "bracket",
       "init_sl": 1491.2771344653197,
       "last_bar": 1798574400,
-      "live_pnl_leveraged": 0.0,
-      "live_pnl_pct": 0.0,
+      "live_pnl_leveraged": 9.04,
+      "live_pnl_pct": 0.904,
       "ml_snap": {
         "_pred": {
           "experts": {
@@ -3913,13 +3913,13 @@
   "stoch_bracket_eth": {
     "active_trade": {
       "asset": "ETH",
-      "duration_sec": 0,
+      "duration_sec": 25519,
       "entry": 1531.59,
       "exit_style": "bracket",
       "init_sl": 1477.8395126204264,
       "last_bar": 1798574400,
-      "live_pnl_leveraged": 0.0,
-      "live_pnl_pct": 0.0,
+      "live_pnl_leveraged": 9.04,
+      "live_pnl_pct": 0.904,
       "ml_snap": {
         "_pred": {
           "experts": {
@@ -4207,7 +4207,7 @@
   },
   "vwap_bracket_eth": {
     "active_trade": null,
-    "last_signal_bar": 1798560000,
+    "last_signal_bar": 1798574400,
     "ml": {
       "cal": {
         "a": 1.0001300788161722,
@@ -4445,7 +4445,7 @@
   },
   "vwap_revert_eth": {
     "active_trade": null,
-    "last_signal_bar": 1798560000,
+    "last_signal_bar": 1798574400,
     "ml": {
       "cal": {
         "a": 0.9831376765325387,
@@ -4684,13 +4684,13 @@
   "zscore_revert_btc": {
     "active_trade": {
       "asset": "BTC",
-      "duration_sec": 0,
+      "duration_sec": 25519,
       "entry": 47879.3,
       "exit_style": "revert",
       "init_sl": 45686.085049629255,
       "last_bar": 1798574400,
-      "live_pnl_leveraged": 0.0,
-      "live_pnl_pct": 0.0,
+      "live_pnl_leveraged": 7.26,
+      "live_pnl_pct": 0.726,
       "ml_snap": {
         "_pred": {
           "experts": {
@@ -4732,7 +4732,7 @@
       "side": "long",
       "sl": 45686.085049629255,
       "strategy_id": "zscore_revert_btc",
-      "target": 48978.39999999999,
+      "target": 48849.235,
       "tf": "4h",
       "tp": null
     },
